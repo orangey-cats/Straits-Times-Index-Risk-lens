@@ -2,7 +2,7 @@
 
 ### Is the STI the best place for a young investor to start? Testing Singapore's benchmark against DIY portfolios.
 
-Many young Singaporeans start investing by buying the Straits Times Index (STI) because it feels like the "safe, diversified" choice. This project tests that assumption with 5 years of data (Dec 2021 – Nov 2026). It builds DIY portfolios from the same 30 STI stocks using only past data, then checks how they perform on later data they never saw.
+Many young Singaporeans may start investing by buying the Straits Times Index (STI) because it feels like the "safe, diversified" choice. This project tests that assumption with 5 years of data (Dec 2021 – Nov 2026). It builds DIY portfolios from the same 30 STI stocks using only past data, then checks how they perform on later data they never saw.
 
 > **Not financial advice.** This is a learning project. Past performance does not guarantee future returns.
 
@@ -39,7 +39,7 @@ DBS, OCBC and UOB are almost 60% of the index. That worked well in 2022–2026, 
 - **Risk-free rate:** 130 six-month Singapore T-bill auctions from MAS (Dec 2021 – Nov 2026). The average cut-off yield was **3.16%** for training and **1.82%** for testing.
 
 ### 2. Data cleaning
-- **Mapletree Industrial Trust** failed silently in the bulk download (all values missing) and was re-downloaded separately.
+- **Mapletree Industrial Trust** had all values missing and thus was re-downloaded separately.
 - **Thai Beverage**'s dividend-adjusted prices contained errors: fake one-day jumps of +116% and +172% around its February and May dividend dates. I found these by screening for daily moves above 25% and replaced them with unadjusted prices.
 - **23 Nov 2026** was missing for all stocks and was dropped.
 
