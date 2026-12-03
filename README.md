@@ -19,13 +19,13 @@ It was built using only training data, held through the test period, and had the
 | Jul 2024 | 1.26 | **1.91** | 12.7% | 12.5% |
 | Jan 2025 | 1.04 | **1.50** | 13.0% | 12.3% |
 
-2. The "optimal" Max-Sharpe portfolio was a case of overfitting
+**2. The "optimal" Max-Sharpe portfolio was a case of overfitting**
 Max-Sharpe had a Sharpe ratio of 2.33 in training, but fell to 1.28 in testing. It was the only strategy that got worse, even though the market improved. It had simply concentrated in stocks that had already gone up (Keppel, Yangzijiang, Sembcorp, OCBC). This suggests that picking stocks because they did well recently is overfitting to the past, not an investment strategy.
 
-3. More diversification isn't automatically better
+**3. More diversification isn't automatically better**
 Splitting money equally across all 30 stocks trailed the STI in every test. Equal weighting puts as much money into weak REITs as into strong banks. This shows that how you diversify matters more than how many stocks you own.
 
-4. Buying the STI mostly means buying three banks
+**4. Buying the STI mostly means buying three banks**
 DBS, OCBC and UOB are almost 60% of the index. That worked well in 2022–2026, when higher interest rates helped banks (DBS and OCBC returned about 25% a year). This shows that the STI is less diversified than it looks. Its recent strength came largely from one sector benefiting from one interest-rate cycle.
 
 ![Out-of-sample test](charts/portfolio_test.png)
