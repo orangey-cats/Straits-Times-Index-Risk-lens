@@ -19,12 +19,14 @@ It was built using only training data, held through the test period, and had the
 | Jul 2024 | 1.26 | **1.91** | 12.7% | 12.5% |
 | Jan 2025 | 1.04 | **1.50** | 13.0% | 12.3% |
 
-**2. The "optimal" Max-Sharpe portfolio was a case of overfitting.**
-In training (2021–2024) it looked spectacular, with a Sharpe ratio of 2.33. In the test period (2025–2026), it was the **only strategy whose Sharpe ratio fell** (to 1.28), even though every other portfolio improved in a stronger market. It put 20% each into the biggest past winners, so it had the highest volatility (~17%) and the worst drawdowns (−18% to −20%) in every test.
+2. The "optimal" Max-Sharpe portfolio was a case of overfitting
+Max-Sharpe had a Sharpe ratio of 2.33 in training, but fell to 1.28 in testing. It was the only strategy that got worse, even though the market improved. It had simply concentrated in stocks that had already gone up (Keppel, Yangzijiang, Sembcorp, OCBC). This suggests that picking stocks because they did well recently is overfitting to the past, not an investment strategy.
 
-**3. Spreading money equally across all 30 stocks did *worse* than the STI** in every test. More diversification did not automatically mean a better result here.
+3. More diversification isn't automatically better
+Splitting money equally across all 30 stocks trailed the STI in every test. Equal weighting puts as much money into weak REITs as into strong banks. This shows that how you diversify matters more than how many stocks you own.
 
-**4. Banks drove the STI.** DBS, OCBC and UOB make up almost 60% of the index. Over the full period, DBS and OCBC returned about 25% a year at only 16–17% volatility, while most REITs returned between −6% and +7% at similar volatility. This is consistent with higher interest rates in 2022–2024 helping banks and hurting REITs.
+4. Buying the STI mostly means buying three banks
+DBS, OCBC and UOB are almost 60% of the index. That worked well in 2022–2026, when higher interest rates helped banks (DBS and OCBC returned about 25% a year). This shows that the STI is less diversified than it looks. Its recent strength came largely from one sector benefiting from one interest-rate cycle.
 
 ![Out-of-sample test](charts/portfolio_test.png)
 
